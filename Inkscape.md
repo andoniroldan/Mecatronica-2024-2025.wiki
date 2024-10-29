@@ -1,0 +1,37 @@
+# Introducción a Inkscape
+
+**Inkscape** es un software de edición de gráficos vectoriales de código abierto y gratuito, ampliamente utilizado en diseño gráfico, ilustración y creación de logotipos. A diferencia de los gráficos rasterizados (como las imágenes JPEG o PNG), los gráficos vectoriales están basados en fórmulas matemáticas que permiten redimensionarlos sin perder calidad, lo cual es ideal para crear ilustraciones escalables que mantienen la nitidez en cualquier tamaño.
+
+Inkscape es una herramienta poderosa que ofrece muchas opciones para crear y manipular gráficos, como:
+- **Dibujo de formas básicas y complejas:** permite dibujar líneas, círculos, rectángulos, polígonos y más.
+- **Edición de nodos y trazados:** brinda control detallado sobre cada curva y línea, lo que facilita la personalización y modificación de los contornos.
+- **Herramientas de transformación y alineación:** ideal para organizar y ajustar elementos en el diseño.
+- **Soporte de estilos y rellenos avanzados:** permite aplicar colores, degradados, patrones y texturas.
+- **Compatibilidad con diferentes formatos de archivo:** puedes exportar tus trabajos a formatos como SVG, PNG, PDF y más.
+
+Este programa es perfecto para diseñadores que buscan una alternativa gratuita y potente, y también es accesible para principiantes que desean aprender diseño vectorial desde cero. La **herramienta Pluma** es una de las más destacadas de Inkscape, ya que permite dibujar contornos detallados y precisos, así como crear curvas y formas complejas. Con un poco de práctica, Inkscape te permitirá llevar tus ideas gráficas a otro nivel.
+
+---
+
+# Aprendiendo a Usar la Herramienta Pluma
+
+La herramienta Pluma es esencial en Inkscape para dibujar contornos y formas. Aquí tienes un breve tutorial para empezar:
+
+### Paso 1: Selecciona la Pluma
+- Actívala en la barra lateral izquierda o presiona **B**.
+
+### Paso 2: Dibuja Líneas Rectas
+- Haz clic en el lienzo para crear puntos y unirlos con líneas rectas.
+
+### Paso 3: Dibuja Curvas
+- Haz clic y arrastra para crear un punto con curva. Ajusta la dirección antes de soltar.
+
+### Paso 4: Cierra el Trazado
+- Haz clic en el primer punto para cerrar la figura.
+
+### Ejercicio: Ardilla Reflejada
+Prueba dibujar una silueta de ardilla, duplica la figura y rota el duplicado para simular un reflejo. Ajusta la opacidad del reflejo para un efecto más realista.
+
+¡Practica con la Pluma para mejorar tus habilidades en Inkscape!
+
+![ardilla_reflejada_en_el_agua](https://github.com/user-attachments/assets/80d18497-70f9-4f62-9735-9420d5719153)

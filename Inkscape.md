@@ -35,3 +35,7 @@ Aqui probé a hacer formas y conseguí crear la figura de una ardilla reflejada 
 ¡Practica con la Pluma para mejorar tus habilidades en Inkscape!
 
 ![ardilla_reflejada_en_el_agua](https://github.com/user-attachments/assets/80d18497-70f9-4f62-9735-9420d5719153)
+
+También probé a hacer un trébol, que no está perfecto, pero algo es algo!!!
+
+![trebol](https://github.com/user-attachments/assets/a3e57098-36f1-401a-9cd0-01c805f874d4)

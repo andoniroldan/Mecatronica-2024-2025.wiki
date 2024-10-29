@@ -30,7 +30,7 @@ La herramienta Pluma es esencial en Inkscape para dibujar contornos y formas. Aq
 - Haz clic en el primer punto para cerrar la figura.
 
 ### Ejercicio: Ardilla Reflejada
-Prueba dibujar una silueta de ardilla, duplica la figura y rota el duplicado para simular un reflejo. Ajusta la opacidad del reflejo para un efecto más realista.
+Aqui probé a hacer formas y conseguí crear la figura de una ardilla reflejada en el agua.
 
 ¡Practica con la Pluma para mejorar tus habilidades en Inkscape!
 

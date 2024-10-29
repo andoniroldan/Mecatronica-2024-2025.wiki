@@ -36,20 +36,24 @@ Aqui probé a hacer formas y conseguí crear la figura de una ardilla reflejada 
 
 ![ardilla_reflejada_en_el_agua](https://github.com/user-attachments/assets/80d18497-70f9-4f62-9735-9420d5719153)
 
-También probé a hacer un trébol, que no está perfecto, pero algo es algo!!!
+También probé a hacer un trébol con la pluma, que no está perfecto, pero algo es algo!
 
 ![trebol](https://github.com/user-attachments/assets/ff8f0933-0417-4eee-ad92-3f9ed0329eb3)
-
 
 ---
 
 # Reto 2: Cadena de eslabones rectangulares
 
+Este reto consiste en crear una **cadena de eslabones rectangulares**. Para hacer cada eslabón, usé la **herramienta Rectángulo** y ajusté el tamaño y la posición. Luego, con la **herramienta de Duplicado** (Ctrl+D), creé varias copias de los eslabones y los fui alineando en serie para formar la cadena. Esta técnica permite crear diseños repetitivos y es ideal para practicar la distribución y el espaciado de elementos en Inkscape.
+
 ![cadena_de_eslabones_rectangulares](https://github.com/user-attachments/assets/d974ae62-7530-4e58-9bc6-8f09f3e6eda3)
 
 # Reto 3: Cadena de eslabones redondeados y sin relleno
 
+Para este reto, el objetivo era hacer una **cadena de eslabones redondeados** y sin relleno. Utilicé la **herramienta Rectángulo** con esquinas redondeadas, ajustando el radio de los bordes para darle forma curva. Después, eliminé el relleno de los eslabones y dejé solo el borde. De nuevo, dupliqué y alineé cada eslabón para completar la cadena. Este ejercicio ayuda a practicar el uso de contornos sin relleno y el ajuste de bordes en Inkscape.
+
 ![cadena_de_eslabones_redondeados_sin_relleno](https://github.com/user-attachments/assets/6018c0a0-e31a-4fe0-8966-bd13446d52c8)
+
 
 
 

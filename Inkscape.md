@@ -40,3 +40,19 @@ También probé a hacer un trébol, que no está perfecto, pero algo es algo!!!
 
 ![trebol](https://github.com/user-attachments/assets/ff8f0933-0417-4eee-ad92-3f9ed0329eb3)
 
+
+---
+
+# Reto 2: Cadena de eslabones rectangulares
+
+![cadena_de_eslabones_rectangulares](https://github.com/user-attachments/assets/d974ae62-7530-4e58-9bc6-8f09f3e6eda3)
+
+# Reto 3: Cadena de eslabones redondeados y sin relleno
+
+![cadena_de_eslabones_redondeados_sin_relleno](https://github.com/user-attachments/assets/6018c0a0-e31a-4fe0-8966-bd13446d52c8)
+
+
+
+
+
+

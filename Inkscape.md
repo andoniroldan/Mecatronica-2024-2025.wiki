@@ -38,4 +38,5 @@ Aqui probé a hacer formas y conseguí crear la figura de una ardilla reflejada 
 
 También probé a hacer un trébol, que no está perfecto, pero algo es algo!!!
 
-![trebol](https://github.com/user-attachments/assets/a3e57098-36f1-401a-9cd0-01c805f874d4)
+![trebol](https://github.com/user-attachments/assets/ff8f0933-0417-4eee-ad92-3f9ed0329eb3)
+
